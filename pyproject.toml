@@ -1,0 +1,15 @@
+[tool.poetry]
+name = "ice-cream-dataops"
+version = "v1"
+description = "description"
+authors = ["Adina Dumitrescu"]
+license = "y"
+readme = "README.md"
+
+[tool.poetry.dependencies]
+python = "^3.11"
+cognite-toolkit = "0.6.53"
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"
